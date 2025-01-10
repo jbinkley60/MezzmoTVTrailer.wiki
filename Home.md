@@ -92,7 +92,8 @@ Modified the total fetch counter to be for the last 30 days to align to the auto
 
 Powered by TMDB
 
+![tmdb_logo](https://github.com/user-attachments/assets/dcad6703-dc82-49f2-ad6b-9b1c1cc126db)
 
-![tmdb](https://github.com/Conceiva/MovieTrailer/assets/63779136/1f65376d-2a70-4337-a0c7-a4899164b0a8)
+
 
 
