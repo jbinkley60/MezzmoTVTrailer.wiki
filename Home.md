@@ -1,8 +1,6 @@
-Welcome to the Mezzmo TV Show Trailers wiki!
-
 # Welcome to the Mezzmo TV Show Trailers Channel wiki!
 
-## A brand new Mezzmo channel with a client / server architecture based upon the [Mezzmo Movie Trailers 2 Channel](https://github.com/Conceiva/MovieTrailer/wiki)
+## A brand new Mezzmo channel with a client / server architecture based upon the [Mezzmo Movie Trailers 2 Channel](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki)
 
 **This Wiki page is still under construction.  Please check back often for the latest updates**
 
@@ -10,9 +8,9 @@ Welcome to the Mezzmo TV Show Trailers wiki!
 
 [Mezzmo Windows](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web inside your home and outside your home. Install it onto your PC or laptop and start streaming all your files in minutes!  
 
-The Mezzmo TV Show Trailers Channel is database driven, is much faster than normal channels which pull data directly from the Internet , provides for local high quality trailer downloads and many other unique features.  The client can run in a scheduled batch mode, to download new trailers and update the trailer database,  making this totally hands free.   
+The Mezzmo TV Show Trailers Channel is database driven, is much faster than normal channels which pull data directly from the Internet, provides for local high quality trailer downloads and many other unique features.  The client can run in a scheduled batch mode, to download new trailers and update the trailer database,  making this totally hands free.   
 
-[Mezzmo channels](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) are server side solutions which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients.  These include Kodi, Roku, Android and other Mezzmo clients.  
+[Mezzmo channels](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels) are server side solutions which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients.  These include Kodi, Roku, Android and other Mezzmo clients.  
 
 This new Mezzmo TV Show Trailers channel, like the original version, is powered by [The Movie Database](https://www.themoviedb.org) (TMDB).  It will download, via the client, high quality trailers for the 4 major TMDB movie categories:
 
@@ -22,7 +20,7 @@ This new Mezzmo TV Show Trailers channel, like the original version, is powered 
 [Top Rated](https://www.themoviedb.org/tv/top-rated) <br>
 
 
-You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automation and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo TV Show Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki), you can even launch directly into playing a Mezzmo TV Show Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Mezzmo Show TV Episodes to view a listing of all episodes and pull the actor information from your Kodi library, if the TV Show series is in your Kodi library.  The is an unparalleled level of Kodi integration.     
+You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automation and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo TV Show Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/jbinkley60REJECT/MezzmoKodiPlugin/wiki), you can even launch directly into playing a Mezzmo TV Show Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Mezzmo Show TV Episodes to view a listing of all episodes and pull the actor information from your Kodi library, if the TV Show series is in your Kodi library.  The is an unparalleled level of Kodi integration.     
 
 
 ***
