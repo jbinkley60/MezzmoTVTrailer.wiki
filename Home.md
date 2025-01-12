@@ -2,7 +2,6 @@
 
 ## A brand new Mezzmo channel with a client / server architecture based upon the [Mezzmo Movie Trailers 2 Channel](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki)
 
-**This Wiki page is still under construction.  Please check back often for the latest updates**
 
 ### Overview
 
