@@ -72,7 +72,7 @@ The Mezzmo Movie Trailers Channel 2 update is designed for full automation, like
 | Add Arguments (optional) | Additional arguments (i.e  trailers all )                                                                       |
 | Start in (optional)      | Full path to the client software (i.e D:\Mezzmo\Mezzmo_Channels\ )       
 
-If you run the scheduled task as a user task and you have a drive mapping in the [client configuration file](https://github.com/Conceiva/TVTrailer/wiki/Configuration-Settings#client-configuration-file) for the local trailer path you will need to change from a drive letter mapping to the UNC share name.  This is because Microsoft Windows doesn't carryover drive mappings to user level scheduled tasks. 
+If you run the scheduled task as a user task and you have a drive mapping in the [client configuration file](https://github.com/jbinkley60/MezzmoTVTrailer/wiki/Configuration-Settings#client-configuration-file) for the local trailer path you will need to change from a drive letter mapping to the UNC share name.  This is because Microsoft Windows doesn't carryover drive mappings to user level scheduled tasks. 
 
 <br>
 
