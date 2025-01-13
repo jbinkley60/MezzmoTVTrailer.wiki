@@ -1,4 +1,4 @@
-Last updated August 18, 2024
+Last updated January 13, 2025
 
 <br>
 
@@ -7,7 +7,7 @@ The Mezzmo TV Show Trailers Channel has separate configuration options for the c
 
 ### Client Configuration File
 
-The client comes with a [sample configuration file](https://github.com/Conceiva/MovieTrailer/blob/main/client/config.txt).  Before using, you will need to review the file and modify for your environment.   
+The client comes with a [sample configuration file](https://github.com/jbinkley60/MezzmoTVTrailer/blob/main/client/config.txt).  Before using, you will need to review the file and modify for your environment.   
 
 <br>
 
@@ -40,7 +40,8 @@ After setting up and running the client, you will install the server folder onto
 
 <br>
 
-![settings2](https://github.com/Conceiva/TVTrailer/assets/63779136/410fe426-6875-453f-92b9-a9ab54f8c397)
+![settings2](https://github.com/user-attachments/assets/e705963c-5ab5-4140-b2e1-dc1c4cf478db)
+
 
 <br>
 
